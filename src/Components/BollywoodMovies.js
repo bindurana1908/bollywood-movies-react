@@ -6,7 +6,7 @@ import { Heart } from "lucide-react";
 
 function BollywoodMovies() {
     // State for loading indicator
-    const [loading, setLoading] = useState(false);
+    const [loading] = useState(false);
 
     // State for Genre Filter
     const [selectedGenre, setSelectedGenre] = useState("All");
