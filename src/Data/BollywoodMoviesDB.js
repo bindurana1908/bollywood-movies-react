@@ -18,7 +18,7 @@ const bollywoodMoviesDB = [
     "genre": "Drama",
     "director": "Nitesh Tiwari",
     "cast": ["Aamir Khan", "Fatima Sana Shaikh", "Sanya Malhotra"],
-    "rating": 8.3,
+    "rating": 9.3,
     "image": "https://placehold.co/300x450?text=Dangal",
     "favorite": false
   },
@@ -73,7 +73,7 @@ const bollywoodMoviesDB = [
     "genre": "Comedy",
     "director": "Nitesh Tiwari",
     "cast": ["Sushant Singh Rajput", "Shraddha Kapoor", "Varun Sharma"],
-    "rating": 8.3,
+    "rating": 9.3,
     "image": "https://placehold.co/300x450?text=Chhichhore",
     "favorite": false
   },
@@ -150,7 +150,7 @@ const bollywoodMoviesDB = [
     "genre": "Drama",
     "director": "Kabir Khan",
     "cast": ["Salman Khan", "Harshaali Malhotra", "Kareena Kapoor"],
-    "rating": 8.0,
+    "rating": 9.0,
     "image": "https://placehold.co/300x450?text=Bajrangi",
     "favorite": false
   },
@@ -161,7 +161,7 @@ const bollywoodMoviesDB = [
     "genre": "Horror",
     "director": "Amar Kaushik",
     "cast": ["Rajkummar Rao", "Shraddha Kapoor", "Pankaj Tripathi"],
-    "rating": 7.5,
+    "rating": 9.5,
     "image": "https://placehold.co/300x450?text=Stree",
     "favorite": false
   },
